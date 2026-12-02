@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/battery_odev/battery_odev.egg-info/PKG-INFO
+../../build/battery_odev/battery_odev.egg-info/SOURCES.txt
+../../build/battery_odev/battery_odev.egg-info/dependency_links.txt
+../../build/battery_odev/battery_odev.egg-info/requires.txt
+../../build/battery_odev/battery_odev.egg-info/top_level.txt
+../../build/battery_odev/battery_odev.egg-info/zip-safe
+battery_odev/__init__.py
+resource/battery_odev
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
