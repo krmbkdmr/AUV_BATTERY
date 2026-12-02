@@ -1,0 +1,5 @@
+  File "/home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/python3.12/site-packages/battery_odev/battery_node.py", line 1
+    import rclpy from rclpy.node import Node from std_msgs.msg import Float32
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: Did you mean to use 'from ... import ...' instead?
+
