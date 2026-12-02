@@ -1,6 +1,7 @@
 import rclpy
 from rclpy.node import Node
 from std_msgs.msg import Float32
+from std_srvs.srv import Trigger
 
 class BatteryNode(Node):
 
@@ -18,6 +19,7 @@ class BatteryNode(Node):
 
         # Her saniye timer_callback fonksiyonunu çağır
         self.timer = self.create_timer(1.0, self.timer_callback)
+        self.recharge =self.create_service(Trigger,'/recharge',self.recharge_callback)
 
         self.get_logger().info('Battery Node başlatıldı!')
 
@@ -37,6 +39,15 @@ class BatteryNode(Node):
         self.get_logger().info(
             f'Pil Seviyesi: %{self.battery_level}'
         )
+    def recharge_callback(self,request,response):
+        
+        self.battery_level=100
+        response.success=True
+        response.message="Pil Şarj Edildi."
+        self.get_logger().info("Pil Şarj Edildi")
+    
+        return response
+
 
 def main(args=None):
     rclpy.init(args=args)
