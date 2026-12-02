@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/battery_odev/battery_odev.egg-info/PKG-INFO
+writing dependency_links to ../../build/battery_odev/battery_odev.egg-info/dependency_links.txt
+writing entry points to ../../build/battery_odev/battery_odev.egg-info/entry_points.txt
+writing requirements to ../../build/battery_odev/battery_odev.egg-info/requires.txt
+writing top-level names to ../../build/battery_odev/battery_odev.egg-info/top_level.txt
+reading manifest file '../../build/battery_odev/battery_odev.egg-info/SOURCES.txt'
+writing manifest file '../../build/battery_odev/battery_odev.egg-info/SOURCES.txt'
+running build
+running build_py
+copying battery_odev/monitor_node.py -> /home/keremub/ros2_ws/AUV_BATTERY/build/battery_odev/build/lib/battery_odev
+running install
+running install_lib
+copying /home/keremub/ros2_ws/AUV_BATTERY/build/battery_odev/build/lib/battery_odev/monitor_node.py -> /home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/python3.12/site-packages/battery_odev
+byte-compiling /home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/python3.12/site-packages/battery_odev/monitor_node.py to monitor_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/python3.12/site-packages/battery_odev-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/battery_odev/battery_odev.egg-info to /home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/python3.12/site-packages/battery_odev-0.0.0-py3.12.egg-info
+running install_scripts
+Installing battery_node script to /home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/battery_odev
+Installing monitor_node script to /home/keremub/ros2_ws/AUV_BATTERY/install/battery_odev/lib/battery_odev
+writing list of installed files to '/home/keremub/ros2_ws/AUV_BATTERY/build/battery_odev/install.log'

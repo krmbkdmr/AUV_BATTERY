@@ -10,6 +10,7 @@ setup.py
 ../../build/battery_odev/battery_odev.egg-info/zip-safe
 battery_odev/__init__.py
 battery_odev/battery_node.py
+battery_odev/monitor_node.py
 resource/battery_odev
 test/test_copyright.py
 test/test_flake8.py
